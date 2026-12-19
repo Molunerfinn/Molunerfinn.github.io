@@ -8,7 +8,7 @@ on:
 
 env:
   GH_REF: github.com/Molunerfinn/Molunerfinn.github.io.git
-  GH_TOKEN: ${{ secrets.GH_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   ALGOLIA_ADMIN_API_KEY: ${{ secrets.ALGOLIA_ADMIN_API_KEY }}
   ALGOLIA_API_KEY: ${{ secrets.ALGOLIA_API_KEY }}
   ALGOLIA_APP_ID: ${{ secrets.ALGOLIA_APP_ID }}
@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,7 +41,7 @@ jobs:
       - name: Deploy to GitHub Pages repo
         run: |
           if [ -z "$GH_TOKEN" ]; then
-            echo "GH_TOKEN secret must be configured to deploy." >&2
+            echo "GITHUB_TOKEN is not available." >&2
             exit 1
           fi
           cd public
@@ -50,4 +50,4 @@ jobs:
           git config user.email "marksz@teamsz.xyz"
           git add .
           git commit -m "Update docs"
-          git push --force --quiet "https://${GH_TOKEN}@${GH_REF}" master:master
+          git push --force --quiet "https://x-access-token:${GH_TOKEN}@${GH_REF}" master:master
