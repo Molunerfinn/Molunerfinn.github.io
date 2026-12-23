@@ -15,6 +15,8 @@ Typora 最近的一次更新支持图片自定义图片上传服务了，增加�
 
 <!-- more -->
 
+> **2026 年更新**：这篇写于 2020 年，部分设置已经变了，最新的配置步骤见 [Typora 图床配置](https://picgo.app/zh/blog/integrations/typora-image-upload/)。另外 PicGo 早已有了英文界面和英文文档，文中的翻译求助可以忽略；不过 Typora 里的 PicGo.app 选项目前仍只在简体中文界面出现。
+
 ## 自定义图片上传服务的设置
 
 更新 Typora 的最新版，可以在设置-图像处找到自定义图片上传服务的设置区域：
@@ -69,7 +71,7 @@ Typora 支持了两种 PicGo 的上传模式，作为 PicGo 的开发者，我�
 
 ### 1. PicGo.app
 
-[PicGo.app](https://github.com/Molunerfinn/PicGo) 就是用户平时经常使用的图形化界面的 PicGo。而 Typora 对接的上传服务来自于 PicGo v2.2.0+提供的 [PicGo-Server](https://picgo.github.io/PicGo-Doc/zh/guide/advance.html#picgo-server) 的功能，它是一个小型的 HTTP 服务器，会默认开启 36677 端口来监听上传的请求。而 Typora 则会往 36677 端口发送请求来上传图片。所以如果你的 PicGo 版本过低或者 PicGo-Server 功能没有开启，或者端口不是 36677，都无法通过 Typora 的这个功能上传图片。
+[PicGo.app](https://picgo.app/zh/) 就是用户平时经常使用的图形化界面的 PicGo。而 Typora 对接的上传服务来自于 PicGo v2.2.0+提供的 [PicGo-Server](https://docs.picgo.app/zh/gui/guide/advance#picgo-server的使用) 的功能，它是一个小型的 HTTP 服务器，会默认开启 36677 端口来监听上传的请求。而 Typora 则会往 36677 端口发送请求来上传图片。所以如果你的 PicGo 版本过低或者 PicGo-Server 功能没有开启，或者端口不是 36677，都无法通过 Typora 的这个功能上传图片。
 
 ### 2. PicGo-Core
 

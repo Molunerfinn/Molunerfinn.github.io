@@ -319,7 +319,7 @@ after_script:
 2. branches
 3. after_script
 
-`script`是当系统和环境和依赖都准备好之后，你要CI运行的命令。在这里我运行了两个命令，一个是`npm run release`，这个就是打包构建应用啦，并且执行了这个命令之后，`electron-builder`会自动将生成好的安装包推送到我们GitHub仓库的draft release里。另一个是构建PicGo[主页](https://molunerfinn.com/PicGo/)的命令`yarn run build:docs`。
+`script`是当系统和环境和依赖都准备好之后，你要CI运行的命令。在这里我运行了两个命令，一个是`npm run release`，这个就是打包构建应用啦，并且执行了这个命令之后，`electron-builder`会自动将生成好的安装包推送到我们GitHub仓库的draft release里。另一个是构建PicGo[主页](https://picgo.app/zh/)的命令`yarn run build:docs`。
 
 `branches`声明了你要在哪些分支在GitHub接收到了代码更新之后就构建，这里我们自然选择的是master。
 

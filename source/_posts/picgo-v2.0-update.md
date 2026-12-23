@@ -15,7 +15,7 @@ date: 2019-01-13 11:30:00
 
 距离上次更新(v1.6.2)已经过去了5个月，很抱歉2.0版本来得这么晚。本来想着在18年12月（PicGo一周年的时候）发布2.0版本，但是无奈正值研究生开题期间，需要花费不少时间（不然毕不了业了T T），所以这个大版本姗姗来迟。不过从这个版本开始，正式支持插件系统，发挥你们的无限想象，PicGo也能成为一个极致的效率工具。
 
-除了发布PicGo 2.0[本体](https://github.com/Molunerfinn/PicGo/releases/)，一同发布的还有[PicGo-Core](https://picgo.github.io/PicGo-Core-Doc/)（PicGo 2.0的底层，支持CLI和API调用），以及VSCode的PicGo插件[vs-picgo](https://github.com/Spades-S/vs-picgo)等。
+除了发布PicGo 2.0[本体](https://github.com/Molunerfinn/PicGo/releases/)，一同发布的还有[PicGo-Core](https://docs.picgo.app/zh/core/)（PicGo 2.0的底层，支持CLI和API调用），以及VSCode的PicGo插件[vs-picgo](https://github.com/Spades-S/vs-picgo)等。
 
 <!-- more -->
 
@@ -113,7 +113,7 @@ PicGo除了`PicGo-Core`提供的核心功能之外，额外给GUI插件给予一
 
 PicGo第一个稳定版本是在少数派上发布的，详见[PicGo：基于 Electron 的图片上传工具](https://sspai.com/post/42310)。支持macOS、Windows、Linux三平台，开源免费，界面美观，也得到了很多朋友的认可。如果你对它有什么意见或者建议，也欢迎在[issues](https://github.com/Molunerfinn/PicGo/issues)里指出。如果你喜欢它，不妨给它点个star。如果对你真的很有帮助，不妨请我喝杯咖啡（PicGo的GitHub[首页](https://github.com/Molunerfinn/PicGo)有赞助的二维码）？
 
-> 下载地址：https://github.com/Molunerfinn/PicGo/releases
+> 下载地址：https://picgo.app/zh/download/
 
 > Windows用户请下载`.exe`文件，macOS用户请下载`.dmg`文件，Linux用户请下载`.AppImage`文件。
 

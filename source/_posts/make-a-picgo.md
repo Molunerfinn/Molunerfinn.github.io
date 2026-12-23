@@ -28,6 +28,8 @@ date: 2017-12-13 11:11:00
 
 <!-- more -->
 
+> **2026 年更新**：这是 PicGo 第一版的介绍。它现在支持 Windows、macOS 和 Linux，也有了插件系统，最新版本在 [PicGo 官网](https://picgo.app/zh/)。
+
 ## 技术选型
 
 最早最早我想着用swift来写一个原生的应用，主要想着能做出体积友良、性能优秀的应用。不过鉴于swift迭代的太快，很多教程都已经不适合了。并且swift网上的教程对我这个小前端来说着实要学的东西不少。我只是想做个方便自己的工具而已，一切以方便自己作为大前提。作为一个前端工程师，我决定采用[electron](https://electronjs.org/)来开发。同时因为我是Vue的粉丝，一并就使用了[electron-vue](https://github.com/SimulatedGREG/electron-vue)作为我的electron开发脚手架。不得不说，`electron-vue`提供的脚手架做的真的很用心，而且我自己要做修改加配置什么的也很方便。日后做跨平台支持的话也比较容易。

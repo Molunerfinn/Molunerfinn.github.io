@@ -8,9 +8,20 @@ type: "about"
 
 不敢说有什么特别擅长的，涉猎广泛，喜欢尝试新技术。
 
+2017 年开始写 [PicGo](https://picgo.app/zh/)，一个开源的图片上传工具，一直维护到现在。
+
 Linux 基本操作、Vimer、 ~~Sublime 熟悉~~ 、VSCode 熟悉、Git 熟悉。
 
 学习&项目&成长经历：
+
+### 2026 年
+
+- **2026.12** 发布 PicGo 的 [Obsidian 插件](https://community.obsidian.md/plugins/picgo)。年底写了一篇 [2026 年的回顾](https://molunerfinn.com/2026-review/)。
+- **2026.07.01** PicGo Cloud 的云服务上线。
+
+### 2025 年
+
+- **2025.11** PicGo 发布 v2.4.0 正式版。写了一篇 [《写在 PicGo 即将 8 周年之际》](https://molunerfinn.com/8-years-of-PicGo/)。
 
 ### 2020 年
 
@@ -39,7 +50,7 @@ Linux 基本操作、Vimer、 ~~Sublime 熟悉~~ 、VSCode 熟悉、Git 熟悉�
 
 - **2018.08.28** [PicGo](https://github.com/Molunerfinn/PicGo) star 数破 2000，下载量破 12k。【Electron】
 
-- **2018.07.19** [PicGo-Core](https://github.com/Molunerfinn/PicGo-Core) 开坑 PicGo 底层流程系统，将支持插件系统【Node+TypeScript】
+- **2018.07.19** [PicGo-Core](https://github.com/PicGo/PicGo-Core) 开坑 PicGo 底层流程系统，将支持插件系统【Node+TypeScript】
 
 - **2018.07.11** [PicGo](https://github.com/Molunerfinn/PicGo) 更新 v1.6 版本，支持阿里云 OSS，imgur，mini 窗口，批量删除等功能。【Electron】
 

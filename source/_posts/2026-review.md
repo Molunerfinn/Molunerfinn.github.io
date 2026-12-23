@@ -92,7 +92,7 @@ date: 2026-12-19 00:00
 
 最近我们的三人小群又有一些不错的想法。我们发现比如有的时候跟 ai 聊的一些内容、想法整理成 markdown 、HTML 之后，想要发给别人看，不是很容易，尤其如果里面有图片、其他附件的话。于是我们就想着利用我们的 PicGo Cloud，既可以帮你把 markdown、HTML 里的图片、附件上传成外链，又能帮你把你的 markdown 转成 HTML 发布到公网。不管是配合 agent 还是直接利用 picgo 的 cli、app，这件事情都将变得无比简单和流畅。从本地 markdown \ HTML -> 公网可访问的 page，只需要一步。
 
-同时，因为 markdown 本身转成 HTML 之后样式是比较自由的，为了让阅读体验比较护眼，我也花精力打磨和优化了 PicGo Page 默认模板的颜色、样式、字体、间距等等。有了这个打底，我们后续也能继续推出新的内置模板、用户自定义模板等功能。参考这个[示例页面](https://picgopage.com/p/am7vcpt3/8581c618-e388-4c9a-a6f8-b92ff8c32a95)：
+同时，因为 markdown 本身转成 HTML 之后样式是比较自由的，为了让阅读体验比较护眼，我也花精力打磨和优化了 [PicGo Pages](https://picgo.app/zh/pages/) 默认模板的颜色、样式、字体、间距等等。有了这个打底，我们后续也能继续推出新的内置模板、用户自定义模板等功能。参考这个[示例页面](https://picgopage.com/p/am7vcpt3/8581c618-e388-4c9a-a6f8-b92ff8c32a95)：
 
 ![](https://pics.molunerfinn.com/blog/20261211201303501.webp)
 
@@ -100,7 +100,7 @@ date: 2026-12-19 00:00
 
 有了上面这个功能之后，我们也很快想到，基于这个功能，我们是否就能做本地 Obsidian 的文章快速发布和分享了，好像一切都顺理成章了！
 
-于是我们又基于这个功能做了一个 [obsidian-plugin-picgo](https://community.obsidian.md/plugins/picgo)。不光支持了 PicGo Pages 的发布，也顺便把 PicGo 提供的快捷图片上传功能也带上了。可以说以后用 Obsidian 写文章，传图和发布都可以用 PicGo 官方插件来处理了！ 而且如果完全使用 PicGo Cloud 提供的图床的话，手机端的 Obsidian 也能用上这个插件，无缝使用图床、发布的功能，因为这些都不依赖 Node.js，只依赖 PicGo Cloud 账号。
+于是我们又基于这个功能做了一个 [obsidian-plugin-picgo](https://community.obsidian.md/plugins/picgo)。不光支持了 PicGo Pages 的发布，也顺便把 PicGo 提供的快捷图片上传功能也带上了。可以说以后用 Obsidian 写文章，传图和发布都可以用 [PicGo 官方插件](https://picgo.app/zh/blog/integrations/obsidian-image-upload/)来处理了！ 而且如果完全使用 PicGo Cloud 提供的图床的话，手机端的 Obsidian 也能用上这个插件，无缝使用图床、发布的功能，因为这些都不依赖 Node.js，只依赖 PicGo Cloud 账号。
 
 这个插件，现在也已经上架到 Obsidian 官方的社区插件库里了，你只需要搜索 PicGo，就能找到同名的它。（包括这篇文章里的大部分图片，也是我在 Obsidian 里通过自己的 PicGo 插件上传的）
 

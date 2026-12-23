@@ -553,7 +553,7 @@ const guiMenu = ctx => {
 5. [picgo-plugin-qingstor-uploader](https://github.com/chengww5217/picgo-plugin-qingstor-uploader) 支持青云云存储的图床插件
 6. [picgo-plugin-blog-uploader](https://github.com/chengww5217/picgo-plugin-blog-uploader) 支持掘金、简书和CSDN来做图床的图床插件
 
-如果你也想为PicGo开发插件，欢迎阅读[开发文档](https://picgo.github.io/PicGo-Core-Doc/zh/)，PicGo有你更精彩哈哈！
+如果你也想为PicGo开发插件，欢迎阅读[开发文档](https://docs.picgo.app/zh/core/dev-guide/cli)，PicGo有你更精彩哈哈！
 
 本文很多都是我在开发`PicGo`的时候碰到的问题、踩的坑。也许文中简单的几句话背后就是我无数次的查阅和调试。希望这篇文章能够给你的`electron-vue`开发带来一些启发。文中相关的代码，你都可以在[PicGo](https://github.com/Molunerfinn/PicGo)和[PicGo-Core](https://github.com/PicGo/PicGo-Core)的项目仓库里找到，欢迎star~如果本文能够给你带来帮助，那么将是我最开心的地方。如果喜欢，欢迎关注我的[博客](https://molunerfinn.com)以及[本系列文章](https://molunerfinn.com/tags/Electron-vue/)的后续进展。
 

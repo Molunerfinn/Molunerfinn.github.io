@@ -130,7 +130,7 @@ v1.5不光更新了上述功能，也修复了不少问题。其中一个尤为�
 
 PicGo第一个稳定版本是在少数派上发布的，详见[PicGo：基于 Electron 的图片上传工具](https://sspai.com/post/42310)。支持macOS和windows双平台，开源免费，界面美观，也得到了很多朋友的认可。本次更新也是充分聆听了大家的[意见](https://github.com/Molunerfinn/PicGo/issues/29)。如果你对它有什么意见或者建议，也欢迎在[issues](https://github.com/Molunerfinn/PicGo/issues)里指出。如果你喜欢它，不妨给它点个star或者请我喝杯咖啡（PicGo的GitHub[首页](https://github.com/Molunerfinn/PicGo)有赞助的二维码）？
 
-> 下载地址：https://github.com/Molunerfinn/PicGo/releases
+> 下载地址：https://picgo.app/zh/download/
 
 > Windows用户请下载`.exe`文件，macOS用户请下载`.dmg`文件。
 

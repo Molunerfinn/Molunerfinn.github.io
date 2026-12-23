@@ -21,7 +21,7 @@ date: 2019-01-18 09:22
 
 - **2018.08.28** [PicGo](https://github.com/Molunerfinn/PicGo) star数破2000，下载量破12k。【Electron】
 
-- **2018.07.19** [PicGo-Core](https://github.com/Molunerfinn/PicGo-Core) 开坑PicGo底层流程系统，将支持插件系统【Node+TypeScript】
+- **2018.07.19** [PicGo-Core](https://github.com/PicGo/PicGo-Core) 开坑PicGo底层流程系统，将支持插件系统【Node+TypeScript】
 
 - **2018.07.11** [PicGo](https://github.com/Molunerfinn/PicGo) 更新v1.6版本，支持阿里云OSS，imgur，mini窗口，批量删除等功能。【Electron】
 
@@ -107,7 +107,7 @@ date: 2019-01-18 09:22
 1. 要让用户在命令行和Node里都能使用，我为此基于[commander.js](https://github.com/tj/commander.js/)和[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/)给`PicGo-Core`加上了命令行支持，同样插件也能支持注册命令等操作。
 2. 为了方便其他开发者开发插件，首先我得写好一个插件模板[picgo-template-plugin](https://github.com/PicGo/picgo-template-plugin)，并学习了`vue-cli2`和`vue-cli3`对于模板生成的实现，写了一个下载模板、生成模板的命令[init](https://github.com/PicGo/PicGo-Core/blob/dev/src/plugins/commander/init.ts)，好让插件开发者能够快速创建插件模板进行插件开发。
 3. 为了让使用者方便下载使用插件，我写了一个[PluginHandler](https://github.com/PicGo/PicGo-Core/blob/dev/src/lib/PluginHandler.ts)用于调用`npm`命令来下载插件。
-4. 除了写代码，还得写文档，没有文档怎么能有其他开发者为你开发插件呢？所以还花了很大的精力写了`PicGo-Core`的[文档](https://picgo.github.io/PicGo-Core-Doc/zh/)，配图、示例一应俱全。
+4. 除了写代码，还得写文档，没有文档怎么能有其他开发者为你开发插件呢？所以还花了很大的精力写了`PicGo-Core`的[文档](https://docs.picgo.app/zh/core/)，配图、示例一应俱全。
 
 开发完Node版本的`PicGo-Core`之后，我还要将它和Electron版本的`PicGo`整合起来，使得Electron版本的`PicGo`也能拥有插件系统。并且还得通过`ipcMain`等方式，将主进程的信息通知给渲染进程，从而渲染出插件页面里的插件列表：
 
